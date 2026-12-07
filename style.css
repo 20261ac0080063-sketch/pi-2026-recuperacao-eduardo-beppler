@@ -54,3 +54,7 @@ body.modo-escuro h2 {
 body.modo-escuro nav {
   background-color: #222222;
 }
+body.modo-escuro {
+  background: black !important;
+  color: white !important;
+}
