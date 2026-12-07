@@ -58,3 +58,10 @@ body.modo-escuro {
   background: black !important;
   color: white !important;
 }
+#botao-tema {
+  display: incline-block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  padding: 10px 15px;
+  cursor: pointer;
+}
