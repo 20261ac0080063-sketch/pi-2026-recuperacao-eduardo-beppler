@@ -1,1 +1,9 @@
+const botaoTema =
+document.getElemenById("botao-tema");
+botaoTema.addEventListener("click",function() {
+document.body.classList.toggle("modo-escuro");
+});
+
+
+
 
