@@ -43,14 +43,14 @@ nav a {
 a {
   transition: 0.3s;
 }
-.modo-escuro {
+body.modo-escuro {
   background-color: #121212;
-  color: #ffffff;
+  color: white;
 }
-.modo-escuro h1,
-.modo-escuro h2 {
+body.modo-escuro h1,
+body.modo-escuro h2 {
   color: #90baff;
 }
-.modo-escuro nav {
+body.modo-escuro nav {
   background-color: #222222;
 }
