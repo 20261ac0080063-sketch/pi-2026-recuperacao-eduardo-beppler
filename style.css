@@ -65,3 +65,24 @@ body.modo-escuro {
   padding: 10px 15px;
   cursor: pointer;
 }
+.carrosel {
+  text-align: center;
+  margin: 30px auto;
+}
+.galeria {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.galeria img {
+  width: 70%;
+  max-width: 500px;
+  heigth: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.galeria button {
+  padding: 10px;
+  cursor: pointer; 
+}
