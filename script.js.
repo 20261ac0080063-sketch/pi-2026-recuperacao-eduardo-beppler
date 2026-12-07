@@ -1,4 +1,13 @@
+document.addEventListener("DOMContentLoad
+ed", function() {
+const botãoTema =
+document.getElementById("botao-tema");
 
-
-alert("JavaScript funcionando");
+if (botaoTema) {
+botaoTema.addEventListener("click",
+function() {
+document.body.classList.toggle("modo-escuro");
+});
+}
+});
 
