@@ -1,6 +1,16 @@
-const botaoTema =
+
+
+document.addEventListener("DOMContentLoad
+ed", function() {
+const botãoTema =
 document.getElementById("botao-tema");
-botaoTema.addEventListener("click",function() {
+
+if (botaoTema) {
+botaoTema.addEventListener("click",
+function() {
 document.body.classList.toggle("modo-escuro");
 });
+}
+});
+
 
