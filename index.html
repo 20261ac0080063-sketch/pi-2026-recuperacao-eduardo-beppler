@@ -21,6 +21,33 @@
   <a href="cronica.html">Crônica</a>
 </nav>
 <script src="script.js"></script>
+<section class="carrosel">
+  <h2>Galeria de Imagens</h2>
+
+  <div class="galeria">
+    <button onclick="mudarImagem(-1)"></button>
+    <img id="imagem-carrosel"
+      src="imagens/TLD.jpg"
+      alt="Galeria de imagens">
+
+    <button on click="mudarImagem(1)"></button>
+  </div>
+</section>
+  <script>
+    cost images = [
+      "imagens/TLD.jpg"
+      "imagens/_95696480_alunos_govba.jpg.webp
+      "imagens/edu.jpg"
+    ];
+    let atual = 0
+    function mudarImagem(direcao) {
+      atual = (atual + direcao + imagens.length)
+      % imagens.length
+      document.getElement.ById("imagem-carrosel").sr
+      c = imagens[atual];
+    }
+  </script>
+
 </body>
 
 </html>
