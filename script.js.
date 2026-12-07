@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoad
 ed", function() {
-const botãoTema =
+const botaoTema =
 document.getElementById("botao-tema");
 });
 if (botaoTema) {
