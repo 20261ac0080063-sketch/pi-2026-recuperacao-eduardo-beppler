@@ -21,35 +21,33 @@
   <a href="cronica.html">Crônica</a>
 </nav>
 <script src="script.js"></script>
-<section class="carrosel">
-  <h2>Galeria de Imagens</h2>
-
-    <section>
-      <h2>Galeria de imagens</h2>
-      <button onclick="mudarImagem(-1)"></button>
-      <img id="imagem-carrosel"
-        src="imagens/TLD.jpg"
-        alt="galeria"
-        style="width:70%;
-        max-width:500px;">
-      <button onclick="mudarImagem(1)"></button>
-    </section>
+ <h2> galeria de imagens</h2>
+<button id="anterior"></button>
+<img id="foto" src="imagens/TLD.jpg"
+  width="70%">
+  <button id="proximo">>←</button>
   <script>
-    cost imagens = [
+    const fotos = [
       "imagens/TLD.jpg",
-      "imagens/_95696480_alunos.govba.jpg.webp",
+      "imagens/_95696480_alunos_govba.jpg.webp,
       "imagens/edu.jpg"
-      ];
-    let atual = 0;
-    function mudarImagem(direcao) {
-      atual = (atual + direcao + imagens.length)
-    % imagens.length;
-    const foto =
-      document.getElementById("imagem-carrosel");
-      foto.src = imagens[atual];
-    }
-  </script>
+    ];
+let atual = 0;
+    document.getElementById("anterior").onclick = function() {
+      atual = (atual -1 + fotos.length) %
+        fotos.length;
+      document.getElementById("foto").src =
+        fotos[atual];
+    };
 
+    document.getElementById("proximo").onclick =
+      function() {
+        atual = (atual - 1 + fotos.lngth) %  fotos.length;
+        document.getElementById("foto").src =
+          fotos[atual];
+      };
+  </script>
+  
 </body>
 
 </html>
