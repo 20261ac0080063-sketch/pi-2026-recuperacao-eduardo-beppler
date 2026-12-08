@@ -1,31 +1,22 @@
 document.addEventListener("DOMContentLoaded", function() {
   const botaoTema = document.getElementById("botao-tema");
-  const isEnglish = document.documentElement.lang === "en";
 
-  function atualizarTextoBotao(escuro) {
-    if (!botaoTema) return;
-    if (isEnglish) {
-      botaoTema.textContent = escuro ? "Light mode" : "Dark mode";
-    } else {
-      botaoTema.textContent = escuro ? "Modo claro" : "Modo escuro";
-    }
-  }
-
-  // Mantém o modo escuro ativado ao trocar de página
-  const temaSalvoEscuro = localStorage.getItem("tema") === "escuro";
-  if (temaSalvoEscuro) {
+  if (localStorage.getItem("tema") === "escuro") {
     document.body.classList.add("modo-escuro");
+    if (botaoTema) botaoTema.textContent = "Modo claro";
   }
-  atualizarTextoBotao(temaSalvoEscuro);
 
   if (botaoTema) {
     botaoTema.addEventListener("click", function() {
       document.body.classList.toggle("modo-escuro");
-      const estaEscuro = document.body.classList.contains("modo-escuro");
 
-      atualizarTextoBotao(estaEscuro);
-      localStorage.setItem("tema", estaEscuro ? "escuro" : "claro");
+      if (document.body.classList.contains("modo-escuro")) {
+        botaoTema.textContent = "Modo claro";
+        localStorage.setItem("tema", "escuro");
+      } else {
+        botaoTema.textContent = "Modo escuro";
+        localStorage.setItem("tema", "claro");
+      }
     });
   }
 });
-
