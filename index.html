@@ -20,33 +20,7 @@
 <a href="tcts.html">TCTs</a>
   <a href="cronica.html">Crônica</a>
 </nav>
-<script src="script.js"></script>
- <h2> galeria de imagens</h2>
-<button id="anterior">←</button>
-  <img id="foto" src="imagens/tld.jpg"
-  width="70%">
-  <button id="proximo">→</button>
-  <script>
-    const fotos = [
-      "./imagens/tld.jpg",
-      "./imagens/_95696480_alunos_govba.jpg.webp",
-      "./imagens/edu.jpg"
-    ];
-let atual = 0;
-    document.getElementById("anterior").onclick = function() {
-      atual = (atual -1 + fotos.length) %
-        fotos.length;
-      document.getElementById("foto").src =
-        fotos[atual];
-    };
 
-    document.getElementById("proximo").onclick =
-      function() {
-        atual = (atual - 1 + fotos.lngth) %  fotos.length;
-        document.getElementById("foto").src =
-          fotos[atual];
-      };
-  </script>
   
 </body>
 
