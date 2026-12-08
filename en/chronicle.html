@@ -15,7 +15,7 @@
     <a href="about-me.html">About Me</a>
     <a href="where-we-live.html">Where We Live</a>
     <a href="tcts.html">TCTs</a>
-    <a href="cronica.html">Chronicle</a>
+    <a href="chronicle.html">Chronicle</a>
   </nav>
 
   <h1>Chronicle</h1>
@@ -32,7 +32,25 @@
   <p>In the end, João realized that the problem wasn't earning too little, but rather knowing how to organize his expenses.</p>
   <p><strong>Moral of the Story:</strong> Financial education doesn't mean stopping enjoying life, but learning to make better choices with your money.</p>
 
-  <script src="../script.js"></script>
+  <script>
+    const botaoTema = document.getElementById("botao-tema");
+
+    if (localStorage.getItem("tema") === "escuro") {
+      document.body.classList.add("modo-escuro");
+      botaoTema.textContent = "Light mode";
+    }
+
+    botaoTema.addEventListener("click", function() {
+      document.body.classList.toggle("modo-escuro");
+
+      if (document.body.classList.contains("modo-escuro")) {
+        botaoTema.textContent = "Light mode";
+        localStorage.setItem("tema", "escuro");
+      } else {
+        botaoTema.textContent = "Dark mode";
+        localStorage.setItem("tema", "claro");
+      }
+    });
+  </script>
 </body>
 </html>
-
