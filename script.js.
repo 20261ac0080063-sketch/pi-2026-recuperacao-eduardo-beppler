@@ -11,5 +11,3 @@ document.body.classList.toggle("modo-escuro");
 });}
 document.getElementById("botao-tema").add
 EventListner("click", alternarTema);
-
-
