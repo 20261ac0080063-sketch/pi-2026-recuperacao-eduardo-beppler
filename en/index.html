@@ -24,6 +24,26 @@
     <img src="../imagens/Selo.png" alt="Integrative Project Logo" width="400">
   </div>
 
-  <script src="../script.js"></script>
+  <script>
+    const botaoTema = document.getElementById("botao-tema");
+
+    if (localStorage.getItem("tema") === "escuro") {
+      document.body.classList.add("modo-escuro");
+      botaoTema.textContent = "Light mode";
+    }
+
+    botaoTema.addEventListener("click", function() {
+      document.body.classList.toggle("modo-escuro");
+
+      if (document.body.classList.contains("modo-escuro")) {
+        botaoTema.textContent = "Light mode";
+        localStorage.setItem("tema", "escuro");
+      } else {
+        botaoTema.textContent = "Dark mode";
+        localStorage.setItem("tema", "claro");
+      }
+    });
+  </script>
 </body>
 </html>
+
