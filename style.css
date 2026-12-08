@@ -3,91 +3,110 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 body {
   font-family: Arial, sans-serif;
   background-color: #f4f6f9;
   color: #222;
   line-height: 1.6;
   padding: 20px;
+  transition: background-color 0.3s, color 0.3s;
 }
+
 h1 {
   color: #174ea6;
   text-align: center;
-  margin-botton: 10px;
+  margin-bottom: 10px;
 }
+
 h2 {
   color: #2563a6;
   margin-top: 25px;
-  margin-botton: 10px;
+  margin-bottom: 10px;
 }
+
 p {
-  margin-botton: 15px;
+  margin-bottom: 15px;
   font-size: 16px;
 }
+
 nav {
-  background-color: 174ea6;
+  background-color: #174ea6;
   padding: 15px;
   text-align: center;
   border-radius: 8px;
-  margin-botton: 25px;
+  margin-bottom: 25px;
 }
+
 nav a {
   color: white;
   text-decoration: none;
   margin: 0 12px;
   font-weight: bold;
-}
-nav a {
-  color: #bcd8ff;
-}
-a {
   transition: 0.3s;
 }
+
+nav a:hover {
+  color: #bcd8ff;
+}
+
+/* Estilos do Modo Escuro */
 body.modo-escuro {
   background-color: #121212;
-  color: white;
+  color: #ffffff;
 }
+
 body.modo-escuro h1,
-body.modo-escuro h2 {
+body.modo-escuro h2,
+body.modo-escuro h3 {
   color: #90baff;
 }
+
 body.modo-escuro nav {
   background-color: #222222;
 }
-body.modo-escuro {
-  background: black !important;
-  color: white !important;
-}
+
+/* Botão de Tema */
 #botao-tema {
-  display: incline-block !important;
-  visibility: visible !important;
-  opacity: 1 !important;
+  display: inline-block;
   padding: 10px 15px;
   cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+  color: #222222;
+  font-weight: bold;
 }
+
+body.modo-escuro #botao-tema {
+  background-color: #333333;
+  color: #ffffff;
+  border: 1px solid #666666;
+}
+
+/* Carrossel / Galeria */
 .carrosel {
   text-align: center;
   margin: 30px auto;
 }
+
 .galeria {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
 }
+
 .galeria img {
   width: 70%;
   max-width: 500px;
-  heigth: 300px;
+  height: 300px;
   object-fit: cover;
   border-radius: 10px;
 }
+
 .galeria button {
-  padding: 10px;
-  cursor: pointer; 
-}
-.galeria button {
-  display: incline-block;
+  display: inline-block;
   background-color: #333;
   color: white;
   border: none;
