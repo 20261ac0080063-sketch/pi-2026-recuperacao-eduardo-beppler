@@ -32,6 +32,25 @@
   <p>No fim, João percebeu que o problema não era ganhar pouco, mas sim saber organizar seus gastos.</p>
   <p><strong>Moral da História:</strong> Educação financeira não significa deixar de aproveitar a vida, mas aprender a fazer escolhas melhores com seu dinheiro.</p>
 
-  <script src="script.js"></script>
+  <script>
+    const botaoTema = document.getElementById("botao-tema");
+
+    if (localStorage.getItem("tema") === "escuro") {
+      document.body.classList.add("modo-escuro");
+      botaoTema.textContent = "Modo claro";
+    }
+
+    botaoTema.addEventListener("click", function() {
+      document.body.classList.toggle("modo-escuro");
+
+      if (document.body.classList.contains("modo-escuro")) {
+        botaoTema.textContent = "Modo claro";
+        localStorage.setItem("tema", "escuro");
+      } else {
+        botaoTema.textContent = "Modo escuro";
+        localStorage.setItem("tema", "claro");
+      }
+    });
+  </script>
 </body>
 </html>
