@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projeto integrador-Eduardo</title>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <button id="botao-tema">Modo escuro</button>
@@ -23,6 +23,25 @@
     <img src="imagens/Logo%20projeto%20integrador%201.png" alt="Logo projeto integrador 1" width="400">
   </p>
 
-  <script src="script.js"></script>
+  <script>
+    const botaoTema = document.getElementById("botao-tema");
+
+    if (localStorage.getItem("tema") === "escuro") {
+      document.body.classList.add("modo-escuro");
+      botaoTema.textContent = "Modo claro";
+    }
+
+    botaoTema.addEventListener("click", function() {
+      document.body.classList.toggle("modo-escuro");
+
+      if (document.body.classList.contains("modo-escuro")) {
+        botaoTema.textContent = "Modo claro";
+        localStorage.setItem("tema", "escuro");
+      } else {
+        botaoTema.textContent = "Modo escuro";
+        localStorage.setItem("tema", "claro");
+      }
+    });
+  </script>
 </body>
 </html>
